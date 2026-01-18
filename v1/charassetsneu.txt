@@ -1,0 +1,146 @@
+Below are long, English prompts for all UI/VFX assets of Rixa and Marek, with a 9‑grid or 12‑grid sheet format, plus your style prompt embedded. I kept them character‑specific with color accents.
+
+GLOBAL STYLE PROMPT (append to every prompt)
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+
+RIXA “CHROMLILIE” — UI / VFX PROMPTS (EN)
+1) Rixa Status Effects (Buffs & Debuffs) — 12‑grid sheet
+Prompt:
+Create a 12‑icon grid sheet (3x4 or 4x3) of status effect icons themed for Rixa “Chromlilie” Voss. Icons are clean, readable at small sizes, and feel like stylized punk‑alchemist effects. Use neon magenta, cyan, electric teal, and hot pink accents, with metallic chrome touches and thin hazard‑stripe highlights. Each icon must be centered, on transparent background, with consistent line weight and same icon size.
+Include these 12 effects (labeled as a concept, not as text in the image):
+
+Buff Pulse (glowing heart with chroma halo)
+Crit Surge (sharp lipstick kiss + spark)
+Chrom Rush (chromed vial bursting)
+Overclock (clock with lightning)
+Charm (heart‑shaped lure)
+Confuse (twisted swirl)
+Burn (stylized flame droplet)
+Shock (electric ring)
+Slow (sticky drip or syrup spiral)
+DOT Trail (perfume mist trail)
+Buff Stack (stacked chips)
+Debuff Break (cracked badge)
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+2) Rixa Talent Icons — 9‑grid sheet
+Prompt:
+Create a 9‑icon grid sheet for Rixa’s talent icons, punk‑alchemist theme. Icons must be clean, bold, high contrast, readable at HUD scale. Use neon magenta/cyan accents and chrome vials as motifs.
+Include 9 talents:
+
+Buff Duration
+Status Chance
+AoE Radius
+Charm Chance
+Crit Damage
+Chrom Alchemy (buff + burst)
+Secco & Chaos (tempo + control)
+Heartbreaker (charm + sustain)
+Capstone (Glanzkoller)
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+3) Rixa Ability Icons — 9‑grid sheet
+Prompt:
+Create a 9‑icon grid sheet for Rixa’s ability icons (active + branch flavor). Use neon alchemy aesthetics (vials, bubbles, chrome hearts, secco bottle, spark). Color accents: hot pink, cyan, silver.
+Include icons for:
+
+Bully XL “Hundangriff” (stylized bulldog head)
+Chrom‑Gabe
+Ueberlack
+Chrom‑Overclock
+Glanzkoller (capstone shock burst)
+Secco‑Toast
+Kater‑Ketten
+Hangover‑Herz
+Party‑Rausch (mass charm)
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+4) Rixa Upgrade Icons — 12‑grid sheet
+Prompt:
+Create a 12‑icon grid sheet of upgrade icons for Rixa. Each icon is bold and readable at small size, with neon‑chrome accents.
+Include upgrades: Chrom‑Bonbon, Lipstick Crit, Secco‑Pulse, Herzmagnet, Chromsplitter, Hundeleine, plus 6 generic Rixa‑style upgrades (extra buffs, AoE, charm, status, crit).
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+
+5) Rixa VFX / Magic Bursts — 9‑grid sheet
+Prompt:
+Create a 9‑VFX sprite sheet (grid) for Rixa’s combat effects. Stylized alchemy bursts, heart‑shaped sparks, chrome‑glitter splashes, short shock pulses, charm aura rings. Use neon pink + cyan, with clean silhouettes and hard edges.
+Include:
+
+Buff pulse ring
+Charm swirl
+Shock burst
+Small AoE pop
+DOT trail puff
+Crit spark
+Secco toast wave
+Buff stack flare
+Bully bite impact burst
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+MAREK “SCHROTTANKER” — UI / VFX PROMPTS (EN)
+1) Marek Status Effects (Buffs & Debuffs) — 12‑grid sheet
+Prompt:
+Create a 12‑icon grid sheet of status effects for Marek “Schrottanker” Graul. Theme: heavy scrap armor, magnets, steel, industrial tech. Color accents: steel gray, rust orange, muted teal, with electric blue highlights. Icons must be centered, consistent line weight, transparent background.
+Include these 12 effects:
+
+Shield Gain (shield plate with charge)
+Armor Stack (stacked metal plates)
+Magnet Pull (horseshoe magnet)
+Magnet Slow (magnet + snail)
+Taunt (target plate)
+Bleed (serrated blade droplet)
+Drone Boost (small drone symbol)
+Loot Bonus (scrap pile + arrow)
+Control Lock (chain clamp)
+Damage Reduction (shielded gear)
+Interrupt (electric clamp)
+Rare Drop (shiny bolt)
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+2) Marek Talent Icons — 9‑grid sheet
+Prompt:
+Create a 9‑icon grid sheet for Marek’s talent icons. Use magnet + armor motifs and heavy industrial shapes. Color accents: steel gray, rust orange, deep teal.
+Include 9 talents:
+
+Shield Capacity
+Magnet Radius
+Drone Damage
+Armor
+HP Regen
+Magnetik (control + loot)
+Drohnenwerk (summon + burst)
+Bollwerk (defense + taunt)
+Capstone (Schwerkraftknoten)
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+3) Marek Ability Icons — 9‑grid sheet
+Prompt:
+Create a 9‑icon grid sheet for Marek’s ability icons. Heavy industrial, magnet coils, clamps, drone motifs.
+Include icons for:
+
+Magnetsturm “Kaefig”
+Polwechsel
+Metallregen
+Eddy‑Kaefig
+Schwerkraftknoten (capstone)
+Schrotthummeln
+Akkustand
+Saegezahn
+Schwarmbefehl
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+4) Marek Upgrade Icons — 12‑grid sheet
+Prompt:
+Create a 12‑icon grid sheet for Marek’s upgrade icons. Metallic, rugged, toolbox aesthetic with magnets, gears, welding sparks.
+Include upgrades: Magnet‑Linse, Schrottkrone, Schraubenschwarm, Stahlfaust, Glaettung, Generator‑Herz, plus 6 additional scrap‑tech upgrades (armor, shield, drone, control, loot, sustain).
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+
+5) Marek VFX / Tech Bursts — 9‑grid sheet
+Prompt:
+Create a 9‑VFX sprite sheet for Marek’s combat effects. Industrial magnetic bursts, metal spark showers, clamp pulses, drone volleys, slow fields. Color accents: steel blue + rust orange.
+Include:
+
+Magnet pulse ring
+Shock clamp burst
+Drone hit spark
+Armor plate flash
+Shield recharge shimmer
+Taunt pulse
+Bleed slash burst
+Loot bonus ping
+Heavy impact dust burst
+Style prompt: cel‑shaded, flat colors, hard lighting, sharp silhouettes, scrap‑tech wasteland, readable forms, bold outlines, high contrast, game‑ready UI/VFX, clean shapes, minimal gradients, no photorealism, no soft painterly blur, transparent background.
+If you want separate negative prompts (e.g., “no text, no watermark, no photorealism, no soft gradients”), tell me and I’ll append them to every prompt automatically.
